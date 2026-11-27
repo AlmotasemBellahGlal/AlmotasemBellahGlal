@@ -1,73 +1,22 @@
-# Hi, I'm Almotasem Bellah Glal 👋
+# Almotasem Bellah Glal
 
-### Software Engineer | .NET Developer
+.NET Backend and Full-Stack Developer based in Giza, Egypt. ITI 9-month diploma graduate. I build APIs with ASP.NET Core and Clean Architecture, and Angular front ends. Open to remote work and relocation.
 
-I'm a Software Engineer focused on building reliable backend and full-stack applications using the .NET ecosystem.
+[Portfolio](https://almotasembellahglal.github.io/) | [LinkedIn](https://www.linkedin.com/in/almotasem-bellah-glal/) | almotasembellahglal@gmail.com
 
-🎓 ITI 9-Month Professional Diploma Graduate  
-💻 Focused on Backend & Full-Stack Development  
-🌍 Based in Egypt | Open to relocation opportunities  
+## Featured projects
 
----
+**Industrial Maintenance Copilot**: a .NET API with an Angular workspace and three AI agents that answer from equipment manuals, with citations. [Live demo](https://maintenance-copilot-demo.runasp.net/) | [Code](https://github.com/AlmotasemBellahGlal/industrial-maintenance-copilot)
 
-## 🛠️ Tech Stack
+**FoodLoop**: a food waste reduction platform built as a team project. ASP.NET Core Web API, Clean Architecture, CQRS with MediatR, JWT with refresh tokens, EF Core, SQL Server, unit and integration tests. My part: backend and authentication. [Code](https://github.com/FoodLoopPlatform)
 
-**Backend**
-- C# | .NET | ASP.NET Core
-- ASP.NET MVC | Web API
-- Entity Framework Core | LINQ
-- RESTful APIs | JWT Authentication
-- Clean Architecture | CQRS | MediatR
+**Center Management System**: ASP.NET Core MVC system built for a real client. Identity and role-based authorization, students, teachers, groups, exams, attendance, payments and reports. [Code](https://github.com/AlmotasemBellahGlal/Center-Management-System)
 
-**Frontend**
-- Angular | TypeScript
-- JavaScript | HTML | CSS | Bootstrap
+**Netflix**: a streaming platform inspired by Netflix. ASP.NET MVC, EF Core, SQL Server, authentication and authorization, movies, series, episodes and profiles. [Code](https://github.com/AlmotasemBellahGlal/Netflix)
 
-**Database**
-- SQL Server | T-SQL
+## Stack
 
-**Tools & Technologies**
-- Git | GitHub | Docker
-- Postman | Swagger
-- xUnit | SignalR | gRPC
-
----
-
-## 🚀 Featured Projects
-
-### 🍽️ FoodLoop
-Food waste reduction platform developed as a team project.
-
-- ASP.NET Core Web API
-- Clean Architecture
-- CQRS & MediatR
-- JWT Authentication & Refresh Tokens
-- Entity Framework Core & SQL Server
-- Unit & Integration Testing
-
-### 🏫 Center Management System
-Full management system developed for a real client.
-
-- ASP.NET Core MVC
-- Identity & Role-Based Authorization
-- Student, Teacher & Group Management
-- Exams, Attendance & Payments
-- Educational Materials & Reports
-- SQL Server & Entity Framework Core
-
-### 🎬 Netflix Clone
-Full-stack streaming platform inspired by Netflix.
-
-- ASP.NET MVC
-- Entity Framework Core
-- SQL Server
-- Authentication & Authorization
-- Movies, Series, Episodes & Profiles
-
----
-
-## 📫 Connect With Me
-
-- LinkedIn: linkedin.com/in/almotasem-bellah-glal
-- GitHub: github.com/AlmotasemBellahGlal
-- Email: almotasembellahglal@gmail.com
+- **Backend:** C#, ASP.NET Core, Web API, EF Core, LINQ, JWT, Clean Architecture, CQRS, MediatR, SignalR, gRPC
+- **Frontend:** Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap
+- **Data:** SQL Server, T-SQL
+- **Tools:** Git, Docker, GitHub Actions, xUnit, Postman, Swagger
