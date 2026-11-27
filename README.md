@@ -12,7 +12,7 @@
 
 **Center Management System**: ASP.NET Core MVC system built for a real client. Identity and role-based authorization, students, teachers, groups, exams, attendance, payments and reports. [Code](https://github.com/AlmotasemBellahGlal/Center-Management-System)
 
-**Netflix**: a streaming platform inspired by Netflix. ASP.NET MVC, EF Core, SQL Server, authentication and authorization, movies, series, episodes and profiles. [Code](https://github.com/AlmotasemBellahGlal/Netflix)
+**Netflix**: a streaming platform inspired by Netflix, built as a team project. ASP.NET MVC, EF Core, SQL Server, authentication and authorization, movies, series, episodes and profiles. [Code](https://github.com/AlmotasemBellahGlal/Netflix)
 
 ## Stack
 
